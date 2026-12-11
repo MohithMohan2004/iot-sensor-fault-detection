@@ -1,0 +1,5 @@
+58 trials, 4 at a time, 2 threads each
+[01:20:55] start gpt2 t0: {'epochs': 6, 'lr': 0.0005}[01:20:55] start gpt2 t1: {'epochs': 6, 'lr': 0.001, 'batch_size': 64}
+[01:20:55] start chronos t0: {'epochs': 8, 'lr': 0.0005}
+
+[01:20:55] start chronos t1: {'epochs': 8, 'lr': 0.001, 'batch_size': 64}

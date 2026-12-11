@@ -1,0 +1,39 @@
+Baselines...
+  features for realistic_test_synnorm: (3001, 65) in 18s
+  Threshold rules (calibrated)                   type 0.256  sensor 0.323  both 0.229  false alarms 0.923
+  Gradient boosting + features                   type 0.205  sensor 0.232  both 0.119  false alarms 1.000
+Discriminative models...
+  FaultNet (1D-CNN)                              type 0.162  sensor 0.213  both 0.102  false alarms 1.000
+  FaultTransformer (PatchTST-style)              type 0.103  sensor 0.136  both 0.038  false alarms 1.000
+  SensorTransformer (axial)                      type 0.173  sensor 0.244  both 0.132  false alarms 1.000
+  Vanilla Transformer                            type 0.189  sensor 0.226  both 0.129  false alarms 0.999
+  BERT-Tiny                                      type 0.123  sensor 0.160  both 0.059  false alarms 1.000
+  iTransformer                                   type 0.134  sensor 0.196  both 0.083  false alarms 0.997
+Generative models...
+  FaultGPT (decoder-only)                        type 0.167  sensor 0.138  both 0.071  false alarms 1.000
+  FaultT5 (encoder-decoder)                      type 0.149  sensor 0.196  both 0.090  false alarms 1.000
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+  GPT-2 fine-tuned (pretrained, decoder-only)    type 0.136  sensor 0.159  both 0.062  false alarms 1.000
+  Chronos-T5 fine-tuned (pretrained, enc-dec)    type 0.129  sensor 0.152  both 0.062  false alarms 1.000
+Repair (true labels)...
+  repair_oracle  No repair                                      median NRMSE 1.056  improved 0.00
+  repair_oracle  Hold last value (LOCF)                         median NRMSE 0.839  improved 0.59
+  repair_oracle  Rolling median filter                          median NRMSE 0.692  improved 0.49
+  repair_oracle  Rule-based model fitting (repair.py)           median NRMSE 0.929  improved 0.32
+  repair_oracle  RepairNet (transformer regressor)              median NRMSE 1.542  improved 0.38
+  repair_oracle  FaultGPT (decoder-only)                        median NRMSE 1.423  improved 0.39
+  repair_oracle  FaultT5 (encoder-decoder)                      median NRMSE 1.285  improved 0.44
+  repair_oracle  GPT-2 fine-tuned (pretrained, decoder-only)    median NRMSE 1.130  improved 0.48
+  repair_oracle  Chronos-T5 fine-tuned (pretrained, enc-dec)    median NRMSE 2.680  improved 0.26
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  94%|█████████▎| 159/170 [00:00<00:00, 1578.09it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1645.87it/s]
+  repair_oracle  Chronos-2 zero-shot (+ other sensors)          median NRMSE 0.714  improved 0.65
+Repair (end to end)...
+  repair_e2e     No repair                                      median NRMSE 1.056  improved 0.00
+  repair_e2e     SensorTransformer -> rule-based repair         median NRMSE 0.893  improved 0.22
+  repair_e2e     SensorTransformer -> RepairNet                 median NRMSE 1.308  improved 0.27
+  repair_e2e     FaultGPT (decoder-only) (detects + repairs)    median NRMSE 1.312  improved 0.16
+  repair_e2e     FaultT5 (encoder-decoder) (detects + repairs)  median NRMSE 1.082  improved 0.28
+  repair_e2e     GPT-2 fine-tuned (pretrained, decoder-only) (detects + repairs) median NRMSE 1.004  improved 0.25
+  repair_e2e     Chronos-T5 fine-tuned (pretrained, enc-dec) (detects + repairs) median NRMSE 1.497  improved 0.14
+Wrote results/realistic_zeroshot_benchmark.json, results/realistic_zeroshot_summary.md and figures in demo/

@@ -1,0 +1,10 @@
+2026-12-10 22:36:28 waiting for PID 33218
+2026-12-11 00:30:29 start bench_realistic_zeroshot
+2026-12-11 00:51:33 done  bench_realistic_zeroshot
+2026-12-11 00:51:33 start train_real_cnn
+2026-12-11 00:53:42 done  train_real_cnn
+2026-12-11 00:53:42 start train_real_transformer
+2026-12-11 00:55:33 done  train_real_transformer
+2026-12-11 00:55:33 start train_real_sensor_transformer
+2026-12-11 01:05:46 done  train_real_sensor_transformer
+2026-12-11 01:05:46 start train_real_vanilla

@@ -1,0 +1,33 @@
+Realistic data: 5950 train / 1049 validation windows
+Arch: sensor_transformer  params: 244,808  device: cpu
+epoch   1  loss 2.9899  val fault-type acc 0.5929  val sensor acc 0.5929
+epoch   2  loss 2.6497  val fault-type acc 0.5929  val sensor acc 0.5949
+epoch   3  loss 2.5032  val fault-type acc 0.6149  val sensor acc 0.6740
+epoch   4  loss 2.2230  val fault-type acc 0.6702  val sensor acc 0.7598
+epoch   5  loss 1.9998  val fault-type acc 0.6692  val sensor acc 0.7865
+epoch   6  loss 1.8699  val fault-type acc 0.7102  val sensor acc 0.7741
+epoch   7  loss 1.7434  val fault-type acc 0.7502  val sensor acc 0.8160
+epoch   8  loss 1.6974  val fault-type acc 0.7617  val sensor acc 0.8132
+epoch   9  loss 1.6184  val fault-type acc 0.7436  val sensor acc 0.7922
+epoch  10  loss 1.6002  val fault-type acc 0.7865  val sensor acc 0.8275
+epoch  11  loss 1.5515  val fault-type acc 0.7922  val sensor acc 0.8379
+epoch  12  loss 1.4927  val fault-type acc 0.7969  val sensor acc 0.8513
+epoch  13  loss 1.4520  val fault-type acc 0.8112  val sensor acc 0.8646
+epoch  14  loss 1.4355  val fault-type acc 0.8046  val sensor acc 0.8532
+epoch  15  loss 1.3800  val fault-type acc 0.8093  val sensor acc 0.8551
+epoch  16  loss 1.3542  val fault-type acc 0.8074  val sensor acc 0.8608
+epoch  17  loss 1.2975  val fault-type acc 0.7989  val sensor acc 0.8427
+epoch  18  loss 1.2644  val fault-type acc 0.7836  val sensor acc 0.8322
+epoch  19  loss 1.2245  val fault-type acc 0.8093  val sensor acc 0.8627
+epoch  20  loss 1.1850  val fault-type acc 0.8074  val sensor acc 0.8599
+epoch  21  loss 1.1430  val fault-type acc 0.7950  val sensor acc 0.8379
+epoch  22  loss 1.1212  val fault-type acc 0.8074  val sensor acc 0.8665
+epoch  23  loss 1.0797  val fault-type acc 0.8160  val sensor acc 0.8627
+epoch  24  loss 1.0530  val fault-type acc 0.8189  val sensor acc 0.8637
+epoch  25  loss 1.0279  val fault-type acc 0.8208  val sensor acc 0.8599
+epoch  26  loss 0.9992  val fault-type acc 0.8189  val sensor acc 0.8646
+epoch  27  loss 0.9825  val fault-type acc 0.8170  val sensor acc 0.8627
+epoch  28  loss 0.9646  val fault-type acc 0.8151  val sensor acc 0.8589
+epoch  29  loss 0.9617  val fault-type acc 0.8160  val sensor acc 0.8637
+epoch  30  loss 0.9640  val fault-type acc 0.8170  val sensor acc 0.8618
+Saved best model to checkpoints_realistic/faultnet_sensor_transformer.pt

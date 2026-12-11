@@ -1,0 +1,23 @@
+Realistic data: 5950 train / 1049 validation windows
+Arch: transformer  params: 150,347  device: cpu
+epoch   1  loss 2.8321  val fault-type acc 0.5929  val sensor acc 0.5929
+epoch   2  loss 2.6202  val fault-type acc 0.5929  val sensor acc 0.5929
+epoch   3  loss 2.5584  val fault-type acc 0.5977  val sensor acc 0.6015
+epoch   4  loss 2.2887  val fault-type acc 0.6473  val sensor acc 0.6511
+epoch   5  loss 2.1871  val fault-type acc 0.6463  val sensor acc 0.6587
+epoch   6  loss 2.1261  val fault-type acc 0.6549  val sensor acc 0.7140
+epoch   7  loss 2.0025  val fault-type acc 0.6730  val sensor acc 0.7388
+epoch   8  loss 1.9605  val fault-type acc 0.6806  val sensor acc 0.7464
+epoch   9  loss 1.8633  val fault-type acc 0.6921  val sensor acc 0.7464
+epoch  10  loss 1.8224  val fault-type acc 0.6778  val sensor acc 0.7378
+epoch  11  loss 1.7620  val fault-type acc 0.7026  val sensor acc 0.7674
+epoch  12  loss 1.6916  val fault-type acc 0.6854  val sensor acc 0.7560
+epoch  13  loss 1.6262  val fault-type acc 0.7064  val sensor acc 0.7674
+epoch  14  loss 1.5639  val fault-type acc 0.7150  val sensor acc 0.7855
+epoch  15  loss 1.4614  val fault-type acc 0.7121  val sensor acc 0.7846
+epoch  16  loss 1.4210  val fault-type acc 0.7197  val sensor acc 0.7807
+epoch  17  loss 1.3278  val fault-type acc 0.7283  val sensor acc 0.7788
+epoch  18  loss 1.2826  val fault-type acc 0.7264  val sensor acc 0.7769
+epoch  19  loss 1.2479  val fault-type acc 0.7274  val sensor acc 0.7865
+epoch  20  loss 1.2407  val fault-type acc 0.7216  val sensor acc 0.7807
+Saved best model to checkpoints_realistic/faultnet_transformer.pt

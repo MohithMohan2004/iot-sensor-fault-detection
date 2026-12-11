@@ -1,0 +1,13 @@
+Realistic data: 5950 train / 1049 validation windows
+Arch: vanilla  params: 151,499  device: cpu
+epoch   1  loss 3.0398  val fault-type acc 0.5929  val sensor acc 0.5929
+epoch   2  loss 2.6098  val fault-type acc 0.6082  val sensor acc 0.6168
+epoch   3  loss 2.4586  val fault-type acc 0.6435  val sensor acc 0.6740
+epoch   4  loss 2.1942  val fault-type acc 0.6835  val sensor acc 0.7378
+epoch   5  loss 2.0527  val fault-type acc 0.7007  val sensor acc 0.7550
+epoch   6  loss 1.9832  val fault-type acc 0.7112  val sensor acc 0.7550
+epoch   7  loss 1.9475  val fault-type acc 0.7092  val sensor acc 0.7674
+epoch   8  loss 1.9220  val fault-type acc 0.7150  val sensor acc 0.7626
+epoch   9  loss 1.9067  val fault-type acc 0.7102  val sensor acc 0.7684
+epoch  10  loss 1.8781  val fault-type acc 0.7197  val sensor acc 0.7703
+epoch  11  loss 1.8465  val fault-type acc 0.7235  val sensor acc 0.7884

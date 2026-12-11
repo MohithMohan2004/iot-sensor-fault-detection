@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+checkpoints/
+results/
+demo/
+.claude/
+checkpoints_realistic/
+data/
+*.npz
